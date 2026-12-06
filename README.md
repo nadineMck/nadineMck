@@ -21,7 +21,7 @@
 
 ### `nadine@research:~$ whoami`
 
-I'm **Nadine Mcheik** — a Computer Science & Engineering graduate from the **American University of Beirut**, currently pursuing a master's degree while working in **R&D on agentic AI systems**.
+I'm **Nadine Mcheik** — a Computer Science & Engineering graduate from the **American University of Beirut**, currently working in **R&D on agentic AI systems**.
 
 I like systems that have to do more than answer once.
 
